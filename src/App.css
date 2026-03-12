@@ -1,0 +1,8 @@
+/* Extracted default Vite App.css content removed to avoid #root max-width 1280px restrictions. */
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
